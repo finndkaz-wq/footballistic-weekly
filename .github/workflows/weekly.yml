@@ -3,7 +3,7 @@ name: Weekly quizzes
 # Builds the matchweek quizzes (latest.json) and the next-matchweek data (preview.json), and commits both; the app downloads them (see README.md).
 on:
   schedule:
-    - cron: '30 6 * * *' # every morning at 06:30 UTC: the day after any matchday, weekend or midweek
+    - cron: '0 1 * * *' # once a day at 01:00 UTC, after Europe's late games: midday in eastern Australia (11:00 from April to October)
   workflow_dispatch: {}
 
 permissions:

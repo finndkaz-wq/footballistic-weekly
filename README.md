@@ -3,7 +3,7 @@
 This folder is the whole weekly-quiz service. It is meant to live in its own small repository (so the app's own repository can stay private):
 
 - `build.mjs` builds one quiz per league (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) from the league's latest finished matchweek, using API-Football. Every answer is recomputed from the match results and goal events, nothing is invented.
-- `.github/workflows/weekly.yml` runs both scripts every morning and commits `latest.json` and `preview.json`.
+- `.github/workflows/weekly.yml` runs both scripts once a day and commits `latest.json` and `preview.json`.
 - `preview.mjs` builds the next-matchweek data (fixtures, kick-off and venue, table position and form, last meetings, every squad) into `preview.json` (the five leagues plus the Champions League: the league-stage matchday or knockout round that comes next), for the app's Next matchweek, followed teams and combined XI.
 - `latest.json` (quizzes) and `preview.json` (next matchweek) are what the app downloads.
 
