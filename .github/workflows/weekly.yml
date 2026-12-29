@@ -1,0 +1,54 @@
+name: Weekly quizzes
+
+# Builds the matchweek quizzes (latest.json) and the next-matchweek data (preview.json), and commits both; the app downloads them (see README.md).
+on:
+  schedule:
+    - cron: '30 6 * * *' # every morning at 06:30 UTC: the day after any matchday, weekend or midweek
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # finished matches never change, so their data is kept between runs to save API requests
+      - uses: actions/cache@v4
+        with:
+          path: data/raw/weekly
+          key: api-${{ github.run_id }}
+          restore-keys: api-
+      - name: Build the quizzes
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: node build.mjs --out latest.json
+      - name: Build the next-matchweek data
+        if: ${{ !cancelled() }} # still run when there was no quiz to build
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: node preview.mjs --out preview.json
+      - name: Drop the downloads that only held for today
+        if: ${{ !cancelled() }}
+        run: find data/raw/weekly -name '*-????-??-??.json' -delete || true
+      - name: Commit the new quizzes
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "weekly-quiz-bot"
+          git config user.email "weekly-quiz-bot@users.noreply.github.com"
+          git add latest.json preview.json
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Weekly quizzes $(date -u +%F)"
+            git push
+          fi

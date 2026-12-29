@@ -1,0 +1,945 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-29",
+  "quizzes": [
+    {
+      "id": "prem-2026-mw17",
+      "leagueId": 39,
+      "label": "Prem - MW17",
+      "league": "Premier League",
+      "season": 2026,
+      "round": 17,
+      "from": "2026-12-26",
+      "to": "2026-12-27",
+      "generatedAt": "2026-12-29",
+      "provenance": "api",
+      "sourceRef": "API-Football fixtures and events, Premier League 2026-27, Regular Season - 17",
+      "questions": [
+        {
+          "id": "prem-mw17-1",
+          "kind": "opener",
+          "prompt": "Who scored the first goal in Coventry v Chelsea?",
+          "choices": [
+            "Estêvão",
+            "Joao Pedro",
+            "Jamie Gittens",
+            "Daniel Welbeck"
+          ],
+          "answerIndex": 1,
+          "explanation": "Joao Pedro opened the scoring for Chelsea on 7' in COV 1 - 3 CHE.",
+          "fixtureIds": [
+            1557528
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-2",
+          "kind": "brace",
+          "prompt": "Who scored twice for Brighton in Fulham v Brighton?",
+          "choices": [
+            "Jack Hinshelwood",
+            "Yasin Ayari",
+            "Mats Wieffer",
+            "Diego Gomez"
+          ],
+          "answerIndex": 0,
+          "explanation": "Jack Hinshelwood scored twice (6' and 50') in FUL 0 - 4 BHA.",
+          "fixtureIds": [
+            1557531
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-3",
+          "kind": "biggestwin",
+          "prompt": "Which team had the biggest win of Matchweek 17?",
+          "choices": [
+            "Tottenham",
+            "Manchester United",
+            "Brighton",
+            "Sunderland"
+          ],
+          "answerIndex": 2,
+          "explanation": "FUL 0 - 4 BHA.",
+          "fixtureIds": [
+            1557531
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-4",
+          "kind": "score",
+          "prompt": "What was the score in Coventry v Chelsea?",
+          "choices": [
+            "COV 2 - 3 CHE",
+            "COV 2 - 4 CHE",
+            "COV 1 - 3 CHE",
+            "COV 0 - 2 CHE"
+          ],
+          "answerIndex": 2,
+          "explanation": "COV 1 - 3 CHE.",
+          "fixtureIds": [
+            1557528
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-5",
+          "kind": "ended",
+          "prompt": "Which match ended 1 - 2?",
+          "choices": [
+            "Newcastle v Manchester City",
+            "Aston Villa v Leeds",
+            "Manchester United v Nottingham Forest",
+            "Fulham v Brighton"
+          ],
+          "answerIndex": 0,
+          "explanation": "NEW 1 - 2 MCI was the only 1 - 2 of the week.",
+          "fixtureIds": [
+            1557535
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-6",
+          "kind": "score",
+          "prompt": "What was the score in Manchester United v Nottingham Forest?",
+          "choices": [
+            "MNU 1 - 0 NFO",
+            "MNU 2 - 0 NFO",
+            "MNU 4 - 0 NFO",
+            "MNU 1 - 3 NFO"
+          ],
+          "answerIndex": 1,
+          "explanation": "MNU 2 - 0 NFO.",
+          "fixtureIds": [
+            1557534
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-7",
+          "kind": "redcards",
+          "prompt": "How many red cards were shown in Matchweek 17?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answerIndex": 0,
+          "explanation": "0 red cards in 10 matches.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-8",
+          "kind": "draws",
+          "prompt": "How many matches ended in a draw in Matchweek 17?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answerIndex": 2,
+          "explanation": "3 of the 10 matches were drawn.",
+          "fixtureIds": [
+            1557533,
+            1557532,
+            1557529
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-9",
+          "kind": "cleansheets",
+          "prompt": "How many clean sheets were kept in Matchweek 17?",
+          "choices": [
+            "3",
+            "4",
+            "7",
+            "8"
+          ],
+          "answerIndex": 2,
+          "explanation": "7 teams conceded no goals.",
+          "fixtureIds": [
+            1557527,
+            1557531,
+            1557530,
+            1557536,
+            1557533,
+            1557534
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "prem-mw17-10",
+          "kind": "leader",
+          "prompt": "Which team is top of the table after Matchweek 17?",
+          "choices": [
+            "Liverpool",
+            "Arsenal",
+            "Leeds",
+            "Manchester City"
+          ],
+          "answerIndex": 1,
+          "explanation": "Arsenal lead the table on 38 points after Matchweek 17.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "la-liga-2026-mw17",
+      "leagueId": 140,
+      "label": "La Liga - MW17",
+      "league": "La Liga",
+      "season": 2026,
+      "round": 17,
+      "from": "2026-12-19",
+      "to": "2026-12-21",
+      "generatedAt": "2026-12-29",
+      "provenance": "api",
+      "sourceRef": "API-Football fixtures and events, La Liga 2026-27, Regular Season - 17",
+      "questions": [
+        {
+          "id": "la-liga-mw17-1",
+          "kind": "opener",
+          "prompt": "Who scored the first goal in Alaves v Elche?",
+          "choices": [
+            "T. Martinez",
+            "M. Diaz",
+            "A. Manas",
+            "L. Boye"
+          ],
+          "answerIndex": 0,
+          "explanation": "T. Martinez opened the scoring for Alaves on 60' in ALA 2 - 0 ELC.",
+          "fixtureIds": [
+            1570493
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-2",
+          "kind": "brace",
+          "prompt": "Who scored twice for Villarreal in Osasuna v Villarreal?",
+          "choices": [
+            "Alberto Moleiro",
+            "Tanitoluwa Oluwaseyi",
+            "Georges Mikautadze",
+            "Ayoze Perez"
+          ],
+          "answerIndex": 2,
+          "explanation": "Georges Mikautadze scored twice (31' and 35') in OSA 1 - 3 VIL.",
+          "fixtureIds": [
+            1570499
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-3",
+          "kind": "score",
+          "prompt": "What was the score in Sevilla v Racing Santander?",
+          "choices": [
+            "SEV 4 - 0 RAC",
+            "SEV 0 - 4 RAC",
+            "SEV 2 - 0 RAC",
+            "SEV 2 - 1 RAC"
+          ],
+          "answerIndex": 0,
+          "explanation": "SEV 4 - 0 RAC.",
+          "fixtureIds": [
+            1570501
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-4",
+          "kind": "mostgoals",
+          "prompt": "Which team scored the most goals in Matchweek 17?",
+          "choices": [
+            "Atletico Madrid",
+            "Villarreal",
+            "Sevilla",
+            "Real Betis"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sevilla scored 4.",
+          "fixtureIds": [
+            1570501
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-5",
+          "kind": "sentoff",
+          "prompt": "Who was sent off for Levante in Getafe v Levante?",
+          "choices": [
+            "I. Ndukwe",
+            "Dela",
+            "N. Perez",
+            "J. Cabello"
+          ],
+          "answerIndex": 2,
+          "explanation": "N. Perez was sent off on 90+2' in GET 1 - 0 LEV.",
+          "fixtureIds": [
+            1570498
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-6",
+          "kind": "ended",
+          "prompt": "Which match ended 1 - 3?",
+          "choices": [
+            "Getafe v Levante",
+            "Deportivo La Coruna v Real Madrid",
+            "Athletic Club v Real Betis",
+            "Osasuna v Villarreal"
+          ],
+          "answerIndex": 3,
+          "explanation": "OSA 1 - 3 VIL was the only 1 - 3 of the week.",
+          "fixtureIds": [
+            1570499
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-7",
+          "kind": "streak",
+          "prompt": "Which team has the longest winning run in the league after Matchweek 17?",
+          "choices": [
+            "Sevilla",
+            "Barcelona",
+            "Atletico Madrid",
+            "Real Madrid"
+          ],
+          "answerIndex": 1,
+          "explanation": "Barcelona have won 8 league games in a row.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-8",
+          "kind": "draws",
+          "prompt": "How many matches ended in a draw in Matchweek 17?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "4"
+          ],
+          "answerIndex": 0,
+          "explanation": "0 of the 10 matches were drawn.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-9",
+          "kind": "leader",
+          "prompt": "Which team is top of the table after Matchweek 17?",
+          "choices": [
+            "Atletico Madrid",
+            "Barcelona",
+            "Sevilla",
+            "Real Madrid"
+          ],
+          "answerIndex": 1,
+          "explanation": "Barcelona lead the table on 51 points after Matchweek 17.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "la-liga-mw17-10",
+          "kind": "redcards",
+          "prompt": "How many red cards were shown in Matchweek 17?",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answerIndex": 1,
+          "explanation": "4 red cards in 10 matches.",
+          "fixtureIds": [
+            1570499,
+            1570495,
+            1570498,
+            1570494
+          ],
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-mw16",
+      "leagueId": 135,
+      "label": "Serie A - MW16",
+      "league": "Serie A",
+      "season": 2026,
+      "round": 16,
+      "from": "2026-12-18",
+      "to": "2026-12-20",
+      "generatedAt": "2026-12-29",
+      "provenance": "api",
+      "sourceRef": "API-Football fixtures and events, Serie A 2026-27, Regular Season - 16",
+      "questions": [
+        {
+          "id": "serie-a-mw16-1",
+          "kind": "opener",
+          "prompt": "Who scored the first goal in Frosinone v Lazio?",
+          "choices": [
+            "Danilo Cataldi",
+            "Nicolò Rovella",
+            "Davide Frattesi",
+            "Fisayo Dele-Bashiru"
+          ],
+          "answerIndex": 3,
+          "explanation": "Fisayo Dele-Bashiru opened the scoring for Lazio on 29' in FRO 2 - 6 LAZ.",
+          "fixtureIds": [
+            1550241
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-2",
+          "kind": "brace",
+          "prompt": "Who scored twice for Inter in Lecce v Inter?",
+          "choices": [
+            "Petar Sucic",
+            "Federico Dimarco",
+            "Diop Spence",
+            "Nicolò Barella"
+          ],
+          "answerIndex": 3,
+          "explanation": "Nicolò Barella scored twice (17' and 43') in LEC 1 - 5 INT.",
+          "fixtureIds": [
+            1550243
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-3",
+          "kind": "score",
+          "prompt": "What was the score in Genoa v Udinese?",
+          "choices": [
+            "GEN 0 - 2 UDI",
+            "GEN 2 - 0 UDI",
+            "GEN 4 - 1 UDI",
+            "GEN 1 - 0 UDI"
+          ],
+          "answerIndex": 0,
+          "explanation": "GEN 0 - 2 UDI.",
+          "fixtureIds": [
+            1550242
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-4",
+          "kind": "mostgoals",
+          "prompt": "Which team scored the most goals in Matchweek 16?",
+          "choices": [
+            "Inter",
+            "Lecce",
+            "Cagliari",
+            "Lazio"
+          ],
+          "answerIndex": 3,
+          "explanation": "Lazio scored 6.",
+          "fixtureIds": [
+            1550241
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-5",
+          "kind": "ended",
+          "prompt": "Which match ended 1 - 2?",
+          "choices": [
+            "Torino v Cagliari",
+            "Frosinone v Lazio",
+            "Sassuolo v Parma",
+            "Venezia v Monza"
+          ],
+          "answerIndex": 3,
+          "explanation": "VEN 1 - 2 MON was the only 1 - 2 of the week.",
+          "fixtureIds": [
+            1550246
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-6",
+          "kind": "stoppage",
+          "prompt": "Who scored in stoppage time for Sassuolo against Parma?",
+          "choices": [
+            "Sebastiano Esposito",
+            "Laurs Skjellerup",
+            "Domenico Berardi",
+            "Benjamin Dominguez"
+          ],
+          "answerIndex": 3,
+          "explanation": "Benjamin Dominguez scored in stoppage time (90+6') in SAS 4 - 1 PAR.",
+          "fixtureIds": [
+            1550244
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-7",
+          "kind": "redcards",
+          "prompt": "How many red cards were shown in Matchweek 16?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answerIndex": 0,
+          "explanation": "1 red card in 10 matches.",
+          "fixtureIds": [
+            1550240
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-8",
+          "kind": "totalgoals",
+          "prompt": "How many goals were scored in Matchweek 16 in total?",
+          "choices": [
+            "31",
+            "34",
+            "38",
+            "43"
+          ],
+          "answerIndex": 2,
+          "explanation": "38 goals in 10 matches.",
+          "fixtureIds": [
+            1550241,
+            1550243,
+            1550244,
+            1550237,
+            1550238,
+            1550240,
+            1550245,
+            1550246,
+            1550242,
+            1550239
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-9",
+          "kind": "draws",
+          "prompt": "How many matches ended in a draw in Matchweek 16?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "5"
+          ],
+          "answerIndex": 2,
+          "explanation": "2 of the 10 matches were drawn.",
+          "fixtureIds": [
+            1550237,
+            1550239
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "serie-a-mw16-10",
+          "kind": "streak",
+          "prompt": "Which team has the longest winning run in the league after Matchweek 16?",
+          "choices": [
+            "Sassuolo",
+            "Monza",
+            "Cagliari",
+            "Atalanta"
+          ],
+          "answerIndex": 1,
+          "explanation": "Monza have won 3 league games in a row.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-2026-mw14",
+      "leagueId": 78,
+      "label": "Bundesliga - MW14",
+      "league": "Bundesliga",
+      "season": 2026,
+      "round": 14,
+      "from": "2026-12-18",
+      "to": "2026-12-20",
+      "generatedAt": "2026-12-29",
+      "provenance": "api",
+      "sourceRef": "API-Football fixtures and events, Bundesliga 2026-27, Regular Season - 14",
+      "questions": [
+        {
+          "id": "bundesliga-mw14-1",
+          "kind": "comeback",
+          "prompt": "In which match did a team come from behind to win in Matchweek 14?",
+          "choices": [
+            "FC Augsburg v SC Paderborn 07",
+            "FSV Mainz 05 v 1. FC Köln",
+            "Union Berlin v 1899 Hoffenheim",
+            "Bayer Leverkusen v Eintracht Frankfurt"
+          ],
+          "answerIndex": 0,
+          "explanation": "FC Augsburg trailed and won 3 - 2 (AUG 3 - 2 SCP).",
+          "fixtureIds": [
+            1575261
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-2",
+          "kind": "ended",
+          "prompt": "Which match ended 1 - 1?",
+          "choices": [
+            "Bayern München v Werder Bremen",
+            "SV Elversberg v Hamburger SV",
+            "SC Freiburg v VfB Stuttgart",
+            "FC Schalke 04 v Borussia Mönchengladbach"
+          ],
+          "answerIndex": 1,
+          "explanation": "ELV 1 - 1 HSV was the only 1 - 1 of the week.",
+          "fixtureIds": [
+            1575264
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-3",
+          "kind": "score",
+          "prompt": "What was the score in FSV Mainz 05 v 1. FC Köln?",
+          "choices": [
+            "M05 1 - 1 KOE",
+            "M05 1 - 2 KOE",
+            "M05 2 - 2 KOE",
+            "M05 3 - 3 KOE"
+          ],
+          "answerIndex": 2,
+          "explanation": "M05 2 - 2 KOE.",
+          "fixtureIds": [
+            1575265
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-4",
+          "kind": "sentoff",
+          "prompt": "Who was sent off for Eintracht Frankfurt in Bayer Leverkusen v Eintracht Frankfurt?",
+          "choices": [
+            "N. Collins",
+            "L. Brassier",
+            "J. Maluze",
+            "E. Baum"
+          ],
+          "answerIndex": 3,
+          "explanation": "E. Baum was sent off on 63' in LEV 4 - 1 SGE.",
+          "fixtureIds": [
+            1575259
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-5",
+          "kind": "brace",
+          "prompt": "Who scored twice for Bayer Leverkusen in Bayer Leverkusen v Eintracht Frankfurt?",
+          "choices": [
+            "Ibrahim Maza",
+            "Jonas Hofmann",
+            "Montrell Culbreath",
+            "Afonso Moreira"
+          ],
+          "answerIndex": 3,
+          "explanation": "Afonso Moreira scored twice (11' and 88') in LEV 4 - 1 SGE.",
+          "fixtureIds": [
+            1575259
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-6",
+          "kind": "mostgoals",
+          "prompt": "Which team scored the most goals in Matchweek 14?",
+          "choices": [
+            "Hamburger SV",
+            "1899 Hoffenheim",
+            "VfB Stuttgart",
+            "Bayer Leverkusen"
+          ],
+          "answerIndex": 1,
+          "explanation": "1899 Hoffenheim scored 5.",
+          "fixtureIds": [
+            1575262
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-7",
+          "kind": "draws",
+          "prompt": "How many matches ended in a draw in Matchweek 14?",
+          "choices": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "answerIndex": 0,
+          "explanation": "2 of the 9 matches were drawn.",
+          "fixtureIds": [
+            1575265,
+            1575264
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-8",
+          "kind": "cleansheets",
+          "prompt": "How many clean sheets were kept in Matchweek 14?",
+          "choices": [
+            "1",
+            "2",
+            "5",
+            "6"
+          ],
+          "answerIndex": 1,
+          "explanation": "2 teams conceded no goals.",
+          "fixtureIds": [
+            1575257,
+            1575258
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-9",
+          "kind": "streak",
+          "prompt": "Which team has the longest winning run in the league after Matchweek 14?",
+          "choices": [
+            "Bayer Leverkusen",
+            "SC Freiburg",
+            "FC Augsburg",
+            "Borussia Dortmund"
+          ],
+          "answerIndex": 0,
+          "explanation": "Bayer Leverkusen have won 6 league games in a row.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "bundesliga-mw14-10",
+          "kind": "leader",
+          "prompt": "Which team is top of the table after Matchweek 14?",
+          "choices": [
+            "RB Leipzig",
+            "SC Freiburg",
+            "Bayer Leverkusen",
+            "Bayern München"
+          ],
+          "answerIndex": 2,
+          "explanation": "Bayer Leverkusen lead the table on 31 points after Matchweek 14.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ligue-1-2026-mw14",
+      "leagueId": 61,
+      "label": "Ligue 1 - MW14",
+      "league": "Ligue 1",
+      "season": 2026,
+      "round": 14,
+      "from": "2026-12-11",
+      "to": "2026-12-13",
+      "generatedAt": "2026-12-29",
+      "provenance": "api",
+      "sourceRef": "API-Football fixtures and events, Ligue 1 2026-27, Regular Season - 14",
+      "questions": [
+        {
+          "id": "ligue-1-mw14-1",
+          "kind": "draws",
+          "prompt": "How many matches ended in a draw in Matchweek 14?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answerIndex": 0,
+          "explanation": "1 of the 9 matches were drawn.",
+          "fixtureIds": [
+            1552847
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-2",
+          "kind": "score",
+          "prompt": "What was the score in Auxerre v Toulouse?",
+          "choices": [
+            "AUX 4 - 2 TOU",
+            "AUX 0 - 1 TOU",
+            "AUX 1 - 1 TOU",
+            "AUX 2 - 0 TOU"
+          ],
+          "answerIndex": 2,
+          "explanation": "AUX 1 - 1 TOU.",
+          "fixtureIds": [
+            1552847
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-3",
+          "kind": "brace",
+          "prompt": "Who scored twice for Marseille in Lyon v Marseille?",
+          "choices": [
+            "U. Kadmiri",
+            "K. Abdallah",
+            "A. Gouiri",
+            "N. Maupay"
+          ],
+          "answerIndex": 2,
+          "explanation": "A. Gouiri scored twice (18' and 35') in LYO 1 - 2 MAR.",
+          "fixtureIds": [
+            1552854
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-4",
+          "kind": "ended",
+          "prompt": "Which match ended 0 - 1?",
+          "choices": [
+            "Rennes v Monaco",
+            "Lorient v Lille",
+            "Stade Brestois 29 v Estac Troyes",
+            "Paris Saint Germain v Paris FC"
+          ],
+          "answerIndex": 2,
+          "explanation": "BRE 0 - 1 TRO was the only 0 - 1 of the week.",
+          "fixtureIds": [
+            1552848
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-5",
+          "kind": "redcards",
+          "prompt": "How many red cards were shown in Matchweek 14?",
+          "choices": [
+            "0",
+            "1",
+            "3",
+            "4"
+          ],
+          "answerIndex": 1,
+          "explanation": "1 red card in 9 matches.",
+          "fixtureIds": [
+            1552850
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-6",
+          "kind": "sentoff",
+          "prompt": "Who was sent off for Lille in Lorient v Lille?",
+          "choices": [
+            "Soriba Diaoune",
+            "Maurits Kjaergaard",
+            "Nabil Bentaleb",
+            "Ngal'ayel Mukau"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ngal'ayel Mukau was sent off on 18' in LOR 2 - 0 LIL.",
+          "fixtureIds": [
+            1552850
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-7",
+          "kind": "totalgoals",
+          "prompt": "How many goals were scored in Matchweek 14 in total?",
+          "choices": [
+            "19",
+            "22",
+            "25",
+            "28"
+          ],
+          "answerIndex": 1,
+          "explanation": "22 goals in 9 matches.",
+          "fixtureIds": [
+            1552847,
+            1552852,
+            1552846,
+            1552851,
+            1552848,
+            1552849,
+            1552850,
+            1552853,
+            1552854
+          ],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-8",
+          "kind": "streak",
+          "prompt": "Which team has the longest winning run in the league after Matchweek 14?",
+          "choices": [
+            "Lyon",
+            "Monaco",
+            "Rennes",
+            "Paris Saint Germain"
+          ],
+          "answerIndex": 3,
+          "explanation": "Paris Saint Germain have won 11 league games in a row.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-9",
+          "kind": "leader",
+          "prompt": "Which team is top of the table after Matchweek 14?",
+          "choices": [
+            "Paris Saint Germain",
+            "Paris FC",
+            "Marseille",
+            "Lyon"
+          ],
+          "answerIndex": 0,
+          "explanation": "Paris Saint Germain lead the table on 35 points after Matchweek 14.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "id": "ligue-1-mw14-10",
+          "kind": "cleansheets",
+          "prompt": "How many clean sheets were kept in Matchweek 14?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answerIndex": 0,
+          "explanation": "5 teams conceded no goals.",
+          "fixtureIds": [
+            1552852,
+            1552846,
+            1552848,
+            1552849,
+            1552850
+          ],
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
