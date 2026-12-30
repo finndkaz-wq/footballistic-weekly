@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "quizzes": [
     {
       "id": "prem-2026-mw17",
@@ -11,7 +11,7 @@
       "round": 17,
       "from": "2026-12-26",
       "to": "2026-12-27",
-      "generatedAt": "2026-12-29",
+      "generatedAt": "2026-12-30",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Premier League 2026-27, Regular Season - 17",
       "questions": [
@@ -30,7 +30,7 @@
           "fixtureIds": [
             1557528
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-2",
@@ -47,7 +47,7 @@
           "fixtureIds": [
             1557531
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-3",
@@ -64,7 +64,7 @@
           "fixtureIds": [
             1557531
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-4",
@@ -81,7 +81,7 @@
           "fixtureIds": [
             1557528
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-5",
@@ -98,7 +98,7 @@
           "fixtureIds": [
             1557535
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-6",
@@ -115,7 +115,7 @@
           "fixtureIds": [
             1557534
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-7",
@@ -130,7 +130,7 @@
           "answerIndex": 0,
           "explanation": "0 red cards in 10 matches.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-8",
@@ -149,7 +149,7 @@
             1557532,
             1557529
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-9",
@@ -171,7 +171,7 @@
             1557533,
             1557534
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "prem-mw17-10",
@@ -186,7 +186,7 @@
           "answerIndex": 1,
           "explanation": "Arsenal lead the table on 38 points after Matchweek 17.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -199,7 +199,7 @@
       "round": 17,
       "from": "2026-12-19",
       "to": "2026-12-21",
-      "generatedAt": "2026-12-29",
+      "generatedAt": "2026-12-30",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, La Liga 2026-27, Regular Season - 17",
       "questions": [
@@ -218,7 +218,7 @@
           "fixtureIds": [
             1570493
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-2",
@@ -235,7 +235,7 @@
           "fixtureIds": [
             1570499
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-3",
@@ -252,7 +252,7 @@
           "fixtureIds": [
             1570501
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-4",
@@ -269,7 +269,7 @@
           "fixtureIds": [
             1570501
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-5",
@@ -286,7 +286,7 @@
           "fixtureIds": [
             1570498
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-6",
@@ -303,7 +303,7 @@
           "fixtureIds": [
             1570499
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-7",
@@ -318,7 +318,7 @@
           "answerIndex": 1,
           "explanation": "Barcelona have won 8 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-8",
@@ -333,7 +333,7 @@
           "answerIndex": 0,
           "explanation": "0 of the 10 matches were drawn.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-9",
@@ -348,7 +348,7 @@
           "answerIndex": 1,
           "explanation": "Barcelona lead the table on 51 points after Matchweek 17.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "la-liga-mw17-10",
@@ -368,7 +368,7 @@
             1570498,
             1570494
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -381,7 +381,7 @@
       "round": 16,
       "from": "2026-12-18",
       "to": "2026-12-20",
-      "generatedAt": "2026-12-29",
+      "generatedAt": "2026-12-30",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Serie A 2026-27, Regular Season - 16",
       "questions": [
@@ -400,7 +400,7 @@
           "fixtureIds": [
             1550241
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-2",
@@ -417,7 +417,7 @@
           "fixtureIds": [
             1550243
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-3",
@@ -434,7 +434,7 @@
           "fixtureIds": [
             1550242
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-4",
@@ -451,7 +451,7 @@
           "fixtureIds": [
             1550241
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-5",
@@ -468,7 +468,7 @@
           "fixtureIds": [
             1550246
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-6",
@@ -485,7 +485,7 @@
           "fixtureIds": [
             1550244
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-7",
@@ -502,7 +502,7 @@
           "fixtureIds": [
             1550240
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-8",
@@ -528,7 +528,7 @@
             1550242,
             1550239
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-9",
@@ -546,7 +546,7 @@
             1550237,
             1550239
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "serie-a-mw16-10",
@@ -561,7 +561,7 @@
           "answerIndex": 1,
           "explanation": "Monza have won 3 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -574,7 +574,7 @@
       "round": 14,
       "from": "2026-12-18",
       "to": "2026-12-20",
-      "generatedAt": "2026-12-29",
+      "generatedAt": "2026-12-30",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Bundesliga 2026-27, Regular Season - 14",
       "questions": [
@@ -593,7 +593,7 @@
           "fixtureIds": [
             1575261
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-2",
@@ -610,7 +610,7 @@
           "fixtureIds": [
             1575264
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-3",
@@ -627,7 +627,7 @@
           "fixtureIds": [
             1575265
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-4",
@@ -644,7 +644,7 @@
           "fixtureIds": [
             1575259
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-5",
@@ -661,7 +661,7 @@
           "fixtureIds": [
             1575259
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-6",
@@ -678,7 +678,7 @@
           "fixtureIds": [
             1575262
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-7",
@@ -696,7 +696,7 @@
             1575265,
             1575264
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-8",
@@ -714,7 +714,7 @@
             1575257,
             1575258
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-9",
@@ -729,7 +729,7 @@
           "answerIndex": 0,
           "explanation": "Bayer Leverkusen have won 6 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "bundesliga-mw14-10",
@@ -744,7 +744,7 @@
           "answerIndex": 2,
           "explanation": "Bayer Leverkusen lead the table on 31 points after Matchweek 14.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -757,7 +757,7 @@
       "round": 14,
       "from": "2026-12-11",
       "to": "2026-12-13",
-      "generatedAt": "2026-12-29",
+      "generatedAt": "2026-12-30",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Ligue 1 2026-27, Regular Season - 14",
       "questions": [
@@ -776,7 +776,7 @@
           "fixtureIds": [
             1552847
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-2",
@@ -793,7 +793,7 @@
           "fixtureIds": [
             1552847
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-3",
@@ -810,7 +810,7 @@
           "fixtureIds": [
             1552854
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-4",
@@ -827,7 +827,7 @@
           "fixtureIds": [
             1552848
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-5",
@@ -844,7 +844,7 @@
           "fixtureIds": [
             1552850
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-6",
@@ -861,7 +861,7 @@
           "fixtureIds": [
             1552850
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-7",
@@ -886,7 +886,7 @@
             1552853,
             1552854
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-8",
@@ -901,7 +901,7 @@
           "answerIndex": 3,
           "explanation": "Paris Saint Germain have won 11 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-9",
@@ -916,7 +916,7 @@
           "answerIndex": 0,
           "explanation": "Paris Saint Germain lead the table on 35 points after Matchweek 14.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         },
         {
           "id": "ligue-1-mw14-10",
@@ -937,7 +937,7 @@
             1552849,
             1552850
           ],
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2026-12-30"
         }
       ]
     }
