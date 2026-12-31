@@ -1,192 +1,202 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "quizzes": [
     {
-      "id": "prem-2026-mw17",
+      "id": "prem-2026-mw18",
       "leagueId": 39,
-      "label": "Prem - MW17",
+      "label": "Prem - MW18",
       "league": "Premier League",
       "season": 2026,
-      "round": 17,
-      "from": "2026-12-26",
-      "to": "2026-12-27",
-      "generatedAt": "2026-12-30",
+      "round": 18,
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "generatedAt": "2026-12-31",
       "provenance": "api",
-      "sourceRef": "API-Football fixtures and events, Premier League 2026-27, Regular Season - 17",
+      "sourceRef": "API-Football fixtures and events, Premier League 2026-27, Regular Season - 18",
       "questions": [
         {
-          "id": "prem-mw17-1",
+          "id": "prem-mw18-1",
           "kind": "opener",
-          "prompt": "Who scored the first goal in Coventry v Chelsea?",
+          "prompt": "Who scored the first goal in Coventry v Brentford?",
           "choices": [
-            "Estêvão",
-            "Joao Pedro",
-            "Jamie Gittens",
-            "Daniel Welbeck"
-          ],
-          "answerIndex": 1,
-          "explanation": "Joao Pedro opened the scoring for Chelsea on 7' in COV 1 - 3 CHE.",
-          "fixtureIds": [
-            1557528
-          ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-2",
-          "kind": "brace",
-          "prompt": "Who scored twice for Brighton in Fulham v Brighton?",
-          "choices": [
-            "Jack Hinshelwood",
-            "Yasin Ayari",
-            "Mats Wieffer",
-            "Diego Gomez"
+            "Jaidon Anthony",
+            "Joshua Dasilva",
+            "Kevin Schade",
+            "Fabio Carvalho"
           ],
           "answerIndex": 0,
-          "explanation": "Jack Hinshelwood scored twice (6' and 50') in FUL 0 - 4 BHA.",
+          "explanation": "Jaidon Anthony opened the scoring for Brentford on 5' in COV 1 - 3 BRE.",
           "fixtureIds": [
-            1557531
+            1557538
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
-          "id": "prem-mw17-3",
-          "kind": "biggestwin",
-          "prompt": "Which team had the biggest win of Matchweek 17?",
-          "choices": [
-            "Tottenham",
-            "Manchester United",
-            "Brighton",
-            "Sunderland"
-          ],
-          "answerIndex": 2,
-          "explanation": "FUL 0 - 4 BHA.",
-          "fixtureIds": [
-            1557531
-          ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-4",
-          "kind": "score",
-          "prompt": "What was the score in Coventry v Chelsea?",
-          "choices": [
-            "COV 2 - 3 CHE",
-            "COV 2 - 4 CHE",
-            "COV 1 - 3 CHE",
-            "COV 0 - 2 CHE"
-          ],
-          "answerIndex": 2,
-          "explanation": "COV 1 - 3 CHE.",
-          "fixtureIds": [
-            1557528
-          ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-5",
+          "id": "prem-mw18-2",
           "kind": "ended",
-          "prompt": "Which match ended 1 - 2?",
+          "prompt": "Which match ended 0 - 5?",
           "choices": [
-            "Newcastle v Manchester City",
-            "Aston Villa v Leeds",
-            "Manchester United v Nottingham Forest",
-            "Fulham v Brighton"
-          ],
-          "answerIndex": 0,
-          "explanation": "NEW 1 - 2 MCI was the only 1 - 2 of the week.",
-          "fixtureIds": [
-            1557535
-          ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-6",
-          "kind": "score",
-          "prompt": "What was the score in Manchester United v Nottingham Forest?",
-          "choices": [
-            "MNU 1 - 0 NFO",
-            "MNU 2 - 0 NFO",
-            "MNU 4 - 0 NFO",
-            "MNU 1 - 3 NFO"
-          ],
-          "answerIndex": 1,
-          "explanation": "MNU 2 - 0 NFO.",
-          "fixtureIds": [
-            1557534
-          ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-7",
-          "kind": "redcards",
-          "prompt": "How many red cards were shown in Matchweek 17?",
-          "choices": [
-            "0",
-            "1",
-            "2",
-            "3"
-          ],
-          "answerIndex": 0,
-          "explanation": "0 red cards in 10 matches.",
-          "fixtureIds": [],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-8",
-          "kind": "draws",
-          "prompt": "How many matches ended in a draw in Matchweek 17?",
-          "choices": [
-            "1",
-            "2",
-            "3",
-            "5"
+            "Tottenham v Brighton",
+            "Ipswich v Chelsea",
+            "Hull City v Leeds",
+            "Fulham v Arsenal"
           ],
           "answerIndex": 2,
-          "explanation": "3 of the 10 matches were drawn.",
+          "explanation": "HUL 0 - 5 LEE was the only 0 - 5 of the week.",
           "fixtureIds": [
-            1557533,
-            1557532,
-            1557529
+            1557542
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
-          "id": "prem-mw17-9",
+          "id": "prem-mw18-3",
+          "kind": "score",
+          "prompt": "What was the score in Crystal Palace v Bournemouth?",
+          "choices": [
+            "CRY 2 - 2 BOU",
+            "CRY 1 - 3 BOU",
+            "CRY 0 - 2 BOU",
+            "CRY 2 - 0 BOU"
+          ],
+          "answerIndex": 2,
+          "explanation": "CRY 0 - 2 BOU.",
+          "fixtureIds": [
+            1557539
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-4",
+          "kind": "sentoff",
+          "prompt": "Who was sent off for Coventry in Coventry v Brentford?",
+          "choices": [
+            "Yann Gboho",
+            "Victor Torp",
+            "Frank Onyeka",
+            "Ephron Mason-Clark"
+          ],
+          "answerIndex": 2,
+          "explanation": "Frank Onyeka was sent off on 66' in COV 1 - 3 BRE.",
+          "fixtureIds": [
+            1557538
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-5",
+          "kind": "brace",
+          "prompt": "Who scored twice for Leeds in Hull City v Leeds?",
+          "choices": [
+            "James Justin",
+            "Noah Okafor",
+            "Sean Longstaff",
+            "Anton Stach"
+          ],
+          "answerIndex": 3,
+          "explanation": "Anton Stach scored twice (80' and 87') in HUL 0 - 5 LEE.",
+          "fixtureIds": [
+            1557542
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-6",
+          "kind": "stoppage",
+          "prompt": "Who scored in stoppage time for Bournemouth against Crystal Palace?",
+          "choices": [
+            "David Brooks",
+            "Tyler Adams",
+            "Justin Kluivert",
+            "Ryan Christie"
+          ],
+          "answerIndex": 2,
+          "explanation": "Justin Kluivert scored in stoppage time (90+2') in CRY 0 - 2 BOU.",
+          "fixtureIds": [
+            1557539
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-7",
+          "kind": "leader",
+          "prompt": "Which team is top of the table after Matchweek 18?",
+          "choices": [
+            "Brentford",
+            "Arsenal",
+            "Manchester City",
+            "Leeds"
+          ],
+          "answerIndex": 1,
+          "explanation": "Arsenal lead the table on 41 points after Matchweek 18.",
+          "fixtureIds": [],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-8",
           "kind": "cleansheets",
-          "prompt": "How many clean sheets were kept in Matchweek 17?",
+          "prompt": "How many clean sheets were kept in Matchweek 18?",
+          "choices": [
+            "2",
+            "6",
+            "7",
+            "9"
+          ],
+          "answerIndex": 1,
+          "explanation": "6 teams conceded no goals.",
+          "fixtureIds": [
+            1557542,
+            1557540,
+            1557544,
+            1557539,
+            1557543
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-9",
+          "kind": "totalgoals",
+          "prompt": "How many goals were scored in Matchweek 18 in total?",
+          "choices": [
+            "26",
+            "28",
+            "29",
+            "33"
+          ],
+          "answerIndex": 3,
+          "explanation": "33 goals in 10 matches.",
+          "fixtureIds": [
+            1557546,
+            1557542,
+            1557540,
+            1557544,
+            1557545,
+            1557541,
+            1557539,
+            1557538,
+            1557543,
+            1557537
+          ],
+          "checkedAt": "2026-12-31"
+        },
+        {
+          "id": "prem-mw18-10",
+          "kind": "redcards",
+          "prompt": "How many red cards were shown in Matchweek 18?",
           "choices": [
             "3",
             "4",
-            "7",
-            "8"
+            "6",
+            "7"
           ],
-          "answerIndex": 2,
-          "explanation": "7 teams conceded no goals.",
+          "answerIndex": 0,
+          "explanation": "3 red cards in 10 matches.",
           "fixtureIds": [
-            1557527,
-            1557531,
-            1557530,
-            1557536,
-            1557533,
-            1557534
+            1557545,
+            1557538,
+            1557537
           ],
-          "checkedAt": "2026-12-30"
-        },
-        {
-          "id": "prem-mw17-10",
-          "kind": "leader",
-          "prompt": "Which team is top of the table after Matchweek 17?",
-          "choices": [
-            "Liverpool",
-            "Arsenal",
-            "Leeds",
-            "Manchester City"
-          ],
-          "answerIndex": 1,
-          "explanation": "Arsenal lead the table on 38 points after Matchweek 17.",
-          "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -199,7 +209,7 @@
       "round": 17,
       "from": "2026-12-19",
       "to": "2026-12-21",
-      "generatedAt": "2026-12-30",
+      "generatedAt": "2026-12-31",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, La Liga 2026-27, Regular Season - 17",
       "questions": [
@@ -218,7 +228,7 @@
           "fixtureIds": [
             1570493
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-2",
@@ -235,7 +245,7 @@
           "fixtureIds": [
             1570499
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-3",
@@ -252,7 +262,7 @@
           "fixtureIds": [
             1570501
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-4",
@@ -269,7 +279,7 @@
           "fixtureIds": [
             1570501
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-5",
@@ -286,7 +296,7 @@
           "fixtureIds": [
             1570498
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-6",
@@ -303,7 +313,7 @@
           "fixtureIds": [
             1570499
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-7",
@@ -318,7 +328,7 @@
           "answerIndex": 1,
           "explanation": "Barcelona have won 8 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-8",
@@ -333,7 +343,7 @@
           "answerIndex": 0,
           "explanation": "0 of the 10 matches were drawn.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-9",
@@ -348,7 +358,7 @@
           "answerIndex": 1,
           "explanation": "Barcelona lead the table on 51 points after Matchweek 17.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "la-liga-mw17-10",
@@ -368,7 +378,7 @@
             1570498,
             1570494
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -381,7 +391,7 @@
       "round": 16,
       "from": "2026-12-18",
       "to": "2026-12-20",
-      "generatedAt": "2026-12-30",
+      "generatedAt": "2026-12-31",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Serie A 2026-27, Regular Season - 16",
       "questions": [
@@ -400,7 +410,7 @@
           "fixtureIds": [
             1550241
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-2",
@@ -417,7 +427,7 @@
           "fixtureIds": [
             1550243
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-3",
@@ -434,7 +444,7 @@
           "fixtureIds": [
             1550242
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-4",
@@ -451,7 +461,7 @@
           "fixtureIds": [
             1550241
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-5",
@@ -468,7 +478,7 @@
           "fixtureIds": [
             1550246
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-6",
@@ -485,7 +495,7 @@
           "fixtureIds": [
             1550244
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-7",
@@ -502,7 +512,7 @@
           "fixtureIds": [
             1550240
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-8",
@@ -528,7 +538,7 @@
             1550242,
             1550239
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-9",
@@ -546,7 +556,7 @@
             1550237,
             1550239
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "serie-a-mw16-10",
@@ -561,7 +571,7 @@
           "answerIndex": 1,
           "explanation": "Monza have won 3 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -574,7 +584,7 @@
       "round": 14,
       "from": "2026-12-18",
       "to": "2026-12-20",
-      "generatedAt": "2026-12-30",
+      "generatedAt": "2026-12-31",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Bundesliga 2026-27, Regular Season - 14",
       "questions": [
@@ -593,7 +603,7 @@
           "fixtureIds": [
             1575261
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-2",
@@ -610,7 +620,7 @@
           "fixtureIds": [
             1575264
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-3",
@@ -627,7 +637,7 @@
           "fixtureIds": [
             1575265
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-4",
@@ -644,7 +654,7 @@
           "fixtureIds": [
             1575259
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-5",
@@ -661,7 +671,7 @@
           "fixtureIds": [
             1575259
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-6",
@@ -678,7 +688,7 @@
           "fixtureIds": [
             1575262
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-7",
@@ -696,7 +706,7 @@
             1575265,
             1575264
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-8",
@@ -714,7 +724,7 @@
             1575257,
             1575258
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-9",
@@ -729,7 +739,7 @@
           "answerIndex": 0,
           "explanation": "Bayer Leverkusen have won 6 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "bundesliga-mw14-10",
@@ -744,7 +754,7 @@
           "answerIndex": 2,
           "explanation": "Bayer Leverkusen lead the table on 31 points after Matchweek 14.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -757,7 +767,7 @@
       "round": 14,
       "from": "2026-12-11",
       "to": "2026-12-13",
-      "generatedAt": "2026-12-30",
+      "generatedAt": "2026-12-31",
       "provenance": "api",
       "sourceRef": "API-Football fixtures and events, Ligue 1 2026-27, Regular Season - 14",
       "questions": [
@@ -776,7 +786,7 @@
           "fixtureIds": [
             1552847
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-2",
@@ -793,7 +803,7 @@
           "fixtureIds": [
             1552847
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-3",
@@ -810,7 +820,7 @@
           "fixtureIds": [
             1552854
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-4",
@@ -827,7 +837,7 @@
           "fixtureIds": [
             1552848
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-5",
@@ -844,7 +854,7 @@
           "fixtureIds": [
             1552850
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-6",
@@ -861,7 +871,7 @@
           "fixtureIds": [
             1552850
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-7",
@@ -886,7 +896,7 @@
             1552853,
             1552854
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-8",
@@ -901,7 +911,7 @@
           "answerIndex": 3,
           "explanation": "Paris Saint Germain have won 11 league games in a row.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-9",
@@ -916,7 +926,7 @@
           "answerIndex": 0,
           "explanation": "Paris Saint Germain lead the table on 35 points after Matchweek 14.",
           "fixtureIds": [],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "id": "ligue-1-mw14-10",
@@ -937,7 +947,7 @@
             1552849,
             1552850
           ],
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ]
     }
